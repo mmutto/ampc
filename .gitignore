@@ -1,0 +1,51 @@
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Ignore virtual environments
+venv/
+env/
+.venv/
+.ampyc_venv/
+
+# Ignore macOS-specific files
+.DS_Store
+
+# Ignore Visual Studio Code settings
+.vscode/
+
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore log files
+*.log
+
+# Ignore temporary files
+*.tmp
+*.bak
+*.swp
+
+# Ignore compiled code and binary files
+*.out
+*.so
+*.dll
+*.exe
+
+# Ignore coverage and testing files
+htmlcov/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+
+# Ignore build directories (e.g., from C/C++ or other compiled languages)
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Ignore temporary documentation files
+_build/
+docs/_build/

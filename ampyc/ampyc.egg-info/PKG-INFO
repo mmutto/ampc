@@ -1,0 +1,6 @@
+Metadata-Version: 2.1
+Name: ampyc
+Version: 1.0.0
+Summary: Python implementation of various advanced MPC algorithms
+Author: Mike Zhang, Jerome Sieber, Alexandre Didier, Rahel Rickenbach, Martina Roncoroni
+Author-email: adidier@ethz.ch; rrahel@ethz.ch, mroncoroni@ethz.ch
