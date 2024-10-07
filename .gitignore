@@ -1,4 +1,6 @@
-__pycache__
-.vscode
-venv
-.ipynb_checkpoints
+# Ignore everything
+*
+
+# But not these files...
+!.gitignore
+!*.ipynb
