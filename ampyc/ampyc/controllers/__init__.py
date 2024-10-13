@@ -15,3 +15,8 @@
 '''Controllers'''
 from .mpc import MPC
 from .nonlinear_mpc import NonlinearMPC
+
+from .rmpc import RMPC
+from .nonlinear_rmpc import NonlinearRMPC
+
+from .constraint_tightening_RMPC import ConstraintTighteningRMPC
