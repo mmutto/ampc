@@ -17,6 +17,9 @@ from .mpc import MPC
 from .nonlinear_mpc import NonlinearMPC
 
 from .rmpc import RMPC
-from .nonlinear_rmpc import NonlinearRMPC
+from .nonlinear_rmpc import NonlinearRMPC 
 
 from .constraint_tightening_RMPC import ConstraintTighteningRMPC
+from .constraint_tightening_SMPC import ConstraintTighteningSMPC
+
+from .unconstrained_mpc import UnconstrainedMPC

@@ -13,9 +13,11 @@
 '''
 
 '''Plotting functions'''
-from .plot_x import plot_x_state_time, plot_x_state_state
-from .plot_u import plot_u
+from .plot_x import plot_x_state_time, plot_x_state_state, plot_x_state_time_wo_const, plot_x_state_state_wo_const
+from .plot_u import plot_u, plot_u_wo_const
 from .plot_nmpc import plot_nmpc
 from .plot_costs import plot_costs
 
 from .plot_rmpc_tightenings import plot_rmpc_tightenings, plot_rmpc_tightenings_only, plot_rmpc_tightenings_project
+
+from .plot_rmpc_smpc import plot_rmpc_smpc

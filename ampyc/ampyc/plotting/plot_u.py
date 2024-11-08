@@ -24,3 +24,12 @@ def plot_u(fig_number, u, U, params, label=None):
     plt.ylabel('input')
     plt.xlim([0, num_steps])
     plt.grid(visible=True)
+    
+def plot_u_wo_const(fig_number, u, params, label=None):
+    num_steps = u.shape[0]
+    fig = plt.figure(fig_number)
+    plt.plot(u, color=params.color, alpha=params.alpha, linewidth=params.linewidth, label=label)
+    plt.xlabel('time')
+    plt.ylabel('input')
+    plt.xlim([0, num_steps])
+    plt.grid(visible=True)

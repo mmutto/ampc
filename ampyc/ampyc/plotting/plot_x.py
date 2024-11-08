@@ -75,3 +75,56 @@ def plot_x_state_state(fig_number, x, X, params, label=None, legend_loc='upper r
     handles, labels = ax.get_legend_handles_labels()
     by_label = dict(zip(labels, handles))
     ax.legend(by_label.values(), by_label.keys(), loc=legend_loc)
+    
+def plot_x_state_time_wo_const(fig_number, x, params, label=None, legend_loc='upper right', title=None):
+    # check if the figure number is already open
+    if plt.fignum_exists(fig_number):
+        fig = plt.figure(fig_number)
+        ax1 = fig.axes[0]
+        ax2 = fig.axes[1]
+    else:
+        fig, (ax1, ax2) = plt.subplots(2,1, num=fig_number, sharex=True)
+
+    num_steps = x.shape[0]
+
+    ax1.plot(np.rad2deg(x[:,0,:]), color=params.color, alpha=params.alpha, linewidth=params.linewidth, label=label)
+    ax1.set_ylabel('position [deg]')
+    ax1.set_xlim([0, num_steps])
+    ax1.grid(visible=True)
+    if title is not None:
+        ax1.set_title(title)
+
+    if label is not None:
+        # remove duplicate legend entries
+        handles, labels = ax1.get_legend_handles_labels()
+        by_label = dict(zip(labels, handles))
+        ax1.legend(by_label.values(), by_label.keys(), loc=legend_loc)
+    
+    ax2.plot(np.rad2deg(x[:,1,:]), color=params.color, alpha=params.alpha, linewidth=params.linewidth)
+    ax2.set_xlabel('time')
+    ax2.set_ylabel('velocity [deg/s]')
+    ax2.set_xlim([0, num_steps])
+    ax2.grid(visible=True)
+
+def plot_x_state_state_wo_const(fig_number, x, params, label=None, legend_loc='upper right', title=None):
+    # check if the figure number is already open
+    if plt.fignum_exists(fig_number):
+        fig = plt.figure(fig_number)
+        ax = fig.axes[0]
+    else:
+        fig = plt.figure(fig_number)
+        ax = plt.gca()
+
+    ax.scatter(np.rad2deg(x[0,0,:]), np.rad2deg(x[0,1,:]), marker='o', facecolors='none', color='k', label='initial state')
+    ax.plot(np.rad2deg(x[:,0,:]), np.rad2deg(x[:,1,:]), color=params.color, alpha=params.alpha, linewidth=params.linewidth, label=label)
+
+    ax.set_xlabel('position [deg]')
+    ax.set_ylabel('velocity [deg/s]')
+    ax.grid(visible=True)
+    if title is not None:
+        ax.set_title(title)
+
+    # remove duplicate legend entries
+    handles, labels = ax.get_legend_handles_labels()
+    by_label = dict(zip(labels, handles))
+    ax.legend(by_label.values(), by_label.keys(), loc=legend_loc)

@@ -18,3 +18,7 @@ from .params_nmpc import NonlinearMPCParams
 
 from .params_rmpc import RMPCParams
 from .params_rnmpc import NonlinearRMPCParams
+
+from .params_rmpc_smpc import RMPCSMPCParams
+
+from .params_unconstrained_mpc import UnconstrainedMPCParams
