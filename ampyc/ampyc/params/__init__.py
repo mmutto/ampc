@@ -22,3 +22,5 @@ from .params_rnmpc import NonlinearRMPCParams
 from .params_rmpc_smpc import RMPCSMPCParams
 
 from .params_unconstrained_mpc import UnconstrainedMPCParams
+
+from .params_blr import BLRParams

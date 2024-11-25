@@ -21,3 +21,5 @@ from .plot_costs import plot_costs
 from .plot_rmpc_tightenings import plot_rmpc_tightenings, plot_rmpc_tightenings_only, plot_rmpc_tightenings_project
 
 from .plot_rmpc_smpc import plot_rmpc_smpc
+
+from.plot_blr import plot_blr, plot_theta, plot_blr_non_falsified_set, scatter_plot_theta
